@@ -1,0 +1,285 @@
+{
+  "config": {
+    "rounds": 5,
+    "local_epochs": 1,
+    "dropout_rate": 0.2,
+    "threshold": 3,
+    "committee_size": 5,
+    "clients": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "miners": [
+      "miner_1",
+      "miner_2",
+      "miner_3",
+      "miner_4",
+      "miner_5",
+      "miner_6",
+      "miner_7"
+    ],
+    "crt_moduli": [
+      1000000007,
+      1000000009,
+      1000000033,
+      1000000087
+    ],
+    "ring_modulus": 1000000007,
+    "scale": 10000.0,
+    "seed": 42
+  },
+  "history": [
+    {
+      "round": 1,
+      "leader": "miner_1",
+      "active_clients": [
+        "B",
+        "D"
+      ],
+      "dropped_clients": [
+        "A",
+        "C",
+        "E"
+      ],
+      "avg_train_loss": 0.6388213874295701,
+      "test_accuracy": 0.6706473231315613,
+      "mae": 0.43636706471443176,
+      "mse": 0.21184280514717102,
+      "rmse": 0.46026384830474854,
+      "precision": 0.7676221804511278,
+      "recall": 0.4803705337450375,
+      "f1": 0.5909378674143078,
+      "tp": 3267,
+      "tn": 5943,
+      "fp": 989,
+      "fn": 3534,
+      "test_size": 13733
+    },
+    {
+      "round": 2,
+      "leader": "miner_7",
+      "active_clients": [
+        "A",
+        "B",
+        "D"
+      ],
+      "dropped_clients": [
+        "C",
+        "E"
+      ],
+      "avg_train_loss": 0.6055530622832536,
+      "test_accuracy": 0.6929294466972351,
+      "mae": 0.43461576104164124,
+      "mse": 0.2074311226606369,
+      "rmse": 0.4554460644721985,
+      "precision": 0.6644602851323829,
+      "recall": 0.7675341861490957,
+      "f1": 0.7122876441290851,
+      "tp": 5220,
+      "tn": 4296,
+      "fp": 2636,
+      "fn": 1581,
+      "test_size": 13733
+    },
+    {
+      "round": 3,
+      "leader": "miner_4",
+      "active_clients": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "dropped_clients": [
+        "B"
+      ],
+      "avg_train_loss": 0.5940146403083968,
+      "test_accuracy": 0.7038520574569702,
+      "mae": 0.4216216206550598,
+      "mse": 0.2014974057674408,
+      "rmse": 0.44888463616371155,
+      "precision": 0.6932428611817925,
+      "recall": 0.7210704308189972,
+      "f1": 0.7068828828828829,
+      "tp": 4904,
+      "tn": 4762,
+      "fp": 2170,
+      "fn": 1897,
+      "test_size": 13733
+    },
+    {
+      "round": 4,
+      "leader": "miner_6",
+      "active_clients": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "dropped_clients": [
+        "C"
+      ],
+      "avg_train_loss": 0.5940678917391355,
+      "test_accuracy": 0.7101143002510071,
+      "mae": 0.416172057390213,
+      "mse": 0.19916389882564545,
+      "rmse": 0.44627782702445984,
+      "precision": 0.7300913838120104,
+      "recall": 0.6578444346419644,
+      "f1": 0.6920875551086704,
+      "tp": 4474,
+      "tn": 5278,
+      "fp": 1654,
+      "fn": 2327,
+      "test_size": 13733
+    },
+    {
+      "round": 5,
+      "leader": "miner_1",
+      "active_clients": [
+        "A",
+        "D",
+        "E"
+      ],
+      "dropped_clients": [
+        "B",
+        "C"
+      ],
+      "avg_train_loss": 0.5874363900386085,
+      "test_accuracy": 0.7069103717803955,
+      "mae": 0.3961324095726013,
+      "mse": 0.19634397327899933,
+      "rmse": 0.4431071877479553,
+      "precision": 0.7013344937626922,
+      "recall": 0.7109248639905896,
+      "f1": 0.7060971157356699,
+      "tp": 4835,
+      "tn": 4873,
+      "fp": 2059,
+      "fn": 1966,
+      "test_size": 13733
+    }
+  ],
+  "final_metrics": {
+    "test_accuracy": 0.7069103717803955,
+    "test_size": 13733,
+    "mae": 0.3961324095726013,
+    "mse": 0.19634397327899933,
+    "rmse": 0.4431071877479553,
+    "precision": 0.7013344937626922,
+    "recall": 0.7109248639905896,
+    "f1": 0.7060971157356699,
+    "tp": 4835,
+    "tn": 4873,
+    "fp": 2059,
+    "fn": 1966
+  },
+  "reserve_committee": [
+    "miner_1",
+    "miner_5",
+    "miner_2",
+    "miner_4",
+    "miner_6"
+  ],
+  "chain": [
+    {
+      "round": 1,
+      "seed_next": 314797777,
+      "leader_proof_vrf_sim": "a13927f8a8718dba48296138f1156029078ef1a58d4995dabb787fc567618f41",
+      "global_gradient_commitment": "561bc07e31d81472c90e1603274c47faa49f1ce3beb8cb472aa3977a314b411c",
+      "local_gradient_commitments": {
+        "B": "8be00ff8e0995253cd6e6b9f66ecde9891686f11844a58df6186d8262620af76",
+        "D": "2df552060ccc44827bff6323245398c70f7bbd5ebdc3f9ef79136f91ae1a211a"
+      },
+      "leader": "miner_1",
+      "committee": [
+        "miner_6",
+        "miner_1",
+        "miner_5",
+        "miner_4",
+        "miner_7"
+      ]
+    },
+    {
+      "round": 2,
+      "seed_next": 298471887,
+      "leader_proof_vrf_sim": "326d27da8c7f279ee643ca2e60dceae2d30b7a8c899f78b0c27429d37efd7046",
+      "global_gradient_commitment": "738cff6691b3d43980f6e685b3520d68a3ded53ea1a6f3d18e6a090eb6817c13",
+      "local_gradient_commitments": {
+        "A": "18c93b0370a72462638a99e5561acded937058c8ea6fd8b5c229e6094d8ffff4",
+        "B": "c2146637fa8f370458ab479024d1b378a79c13dadd32c8a3d0fcc33c38fa8041",
+        "D": "e8e85b6030743d31dde93ec25a7914a2b838b7791faed22747d5cd6d3954699b"
+      },
+      "leader": "miner_7",
+      "committee": [
+        "miner_7",
+        "miner_5",
+        "miner_6",
+        "miner_3",
+        "miner_2"
+      ]
+    },
+    {
+      "round": 3,
+      "seed_next": 496348125,
+      "leader_proof_vrf_sim": "e96cbab45cdcf3e971b9e683a1303d912924ed768e10c99025489d555a4dc300",
+      "global_gradient_commitment": "e44d1bdda7f365983846df5a962766a2328131982b751edf44902b6f78056f0f",
+      "local_gradient_commitments": {
+        "A": "15072b8a026919b3ce9c400b329711797b5d337ec3804c8a6728a3090b66241e",
+        "C": "04ee6abc130687d95c38efe8ea33cd1fb98415199b640fd82b1dd8a8a09149e1",
+        "D": "78f52a211461bd6fcf5f6152e6a5f2597639a2e567556980dcd1b262d87e9c95",
+        "E": "1835b59b279bb14d392750b726f422d1f155bd725bc0438bf4861d26200b8c06"
+      },
+      "leader": "miner_4",
+      "committee": [
+        "miner_5",
+        "miner_7",
+        "miner_1",
+        "miner_4",
+        "miner_6"
+      ]
+    },
+    {
+      "round": 4,
+      "seed_next": 226541100,
+      "leader_proof_vrf_sim": "ff685828384f40a7b1a9e32c0e0a34ed3b6b0768164a8743897db2f7ffe2b0e0",
+      "global_gradient_commitment": "f5271a208f4b51bbae12e271101c814653da82d1a533bdb72b2b0416303a93b9",
+      "local_gradient_commitments": {
+        "A": "7a2b3d891ea3ef19454673fd1628021bf02efeb5d1e45be4491503345f215739",
+        "B": "7ba7a16e971ed4fd6b97d937b439975fcbd8faf68c6bc4ff63b7d0d4e8e5be02",
+        "D": "91b6ea44228849ead98c686c22d3a529f3c83a832fb0143d24a8b12c87b233e3",
+        "E": "cc353d301cb113cb842d05755c40bdfb26ae46a4c5ebe541bcf7f7bc48eefec8"
+      },
+      "leader": "miner_6",
+      "committee": [
+        "miner_5",
+        "miner_7",
+        "miner_4",
+        "miner_3",
+        "miner_6"
+      ]
+    },
+    {
+      "round": 5,
+      "seed_next": 802099970,
+      "leader_proof_vrf_sim": "6fafdfa06acd23e6444a4928c572b13f64ba94b48c9cbd249fffb273bd9809e2",
+      "global_gradient_commitment": "f3ee2bc8a90877765e042b048d47387e405134b3311101f59037cf71a719cf88",
+      "local_gradient_commitments": {
+        "A": "721646c696eeed3e6d6ca8f4ccc1f51c365a183d05a5b8cd8dfb8dc23694f0a3",
+        "D": "f3bc0d3e654af9c40b106b5bb0a7bc3b1d739b12beef9fd91725cb4ed447225f",
+        "E": "2870d82e52665bcd637bfdb0997cdcd205bebab69d22f4367e825e8bca39d03f"
+      },
+      "leader": "miner_1",
+      "committee": [
+        "miner_7",
+        "miner_5",
+        "miner_6",
+        "miner_1",
+        "miner_3"
+      ]
+    }
+  ]
+}
